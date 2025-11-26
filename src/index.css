@@ -1,13 +1,68 @@
 body {
-  margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
-    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
-    sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+  background: #0f0f10;
+  font-family: 'Inter', sans-serif;
+  color: #e5e5e7;
 }
 
-code {
-  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
-    monospace;
+.content-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.pomodoro {
+  width: 360px;
+  background: #1c1c1e;
+  padding: 40px;
+  border-radius: 28px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.35);
+  text-align: center;
+  border: 1px solid rgba(255, 255, 255, 0.03);
+}
+
+h2 {
+  color: #f2f2f7;
+  font-weight: 600;
+  margin-bottom: 20px;
+  letter-spacing: 0.5px;
+}
+
+.timer {
+  font-size: 4rem;
+  font-weight: 700;
+  margin-bottom: 30px;
+  color: #ccc;
+}
+
+.controls {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  margin-bottom: 25px;
+}
+
+button {
+  padding: 12px;
+  border-radius: 12px;
+  background: #2c2c2e;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  color: #f2f2f7;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 120ms ease;
+}
+
+button:hover {
+  background: #3a3a3c;
+}
+
+button:active {
+  background: #474749;
+}
+
+.details p {
+  color: #b1b1b3;
+  margin-bottom: 8px;
+  font-size: 0.95rem;
 }
